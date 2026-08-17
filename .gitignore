@@ -1,0 +1,10 @@
+target/
+*.class
+.idea/
+*.iml
+*.iws
+.vscode/
+.DS_Store
+.env
+application-local.yml
+HELP.md
